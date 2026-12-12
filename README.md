@@ -51,5 +51,3 @@ Copy build/inverted_index_gcp.py next to search_frontend.py and start the server
 It listens on port 8080. A query looks like http://your-server:8080/search?query=hello+world
 
 To check the scores, point ENGINE_URL at the server and run tests/test_engine.py from inside the tests folder.
-
-Based on the original project by Omer Cohen and Daniella Kapustyan.
